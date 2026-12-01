@@ -67,4 +67,4 @@ These files have been reviewed and updated for consistency, including matching b
 
 ## Suggested citation
 
-If these scripts support a publication, cite the associated manuscript and provide the repository release/tag or commit hash used to generate the reported results. Add a software license and contributor information according to the project team's preferences before making the repository public.
+If these scripts support a publication, cite the associated manuscript and provide the repository release/tag or commit hash used to generate the reported results. Add a software license and contributor information according to the project team's preferences.
