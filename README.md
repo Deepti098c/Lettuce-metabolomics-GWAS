@@ -41,6 +41,16 @@ Install missing packages in R with:
 install.packages(c("data.table", "progress"))
 ```
 
+
+### External software and dependencies
+
+- GAPIT (Genome Association and Prediction Integrated Tool): Used for genome-wide association analysis with the FarmCPU method. GAPIT is publicly available and is not included in this repository.
+
+  Official repository: https://github.com/jiabowang/GAPIT
+
+- R package dependencies: `data.table` and `progress`.
+
+
 ## Input data and reproducibility
 
 The scripts expect the project directory structure and input file names documented in the README inside each workflow folder. They do not include the genotype, phenotype, association, or annotation data. Large/private project data should not be committed to a public GitHub repository.
