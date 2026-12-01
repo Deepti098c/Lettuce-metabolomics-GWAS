@@ -131,12 +131,6 @@ association file contains a MAF column, the script also applies
 input, the file is assumed to have come from the upstream MAF 0.05 GWAS
 run.
 
-## Important interpretation note
-
-The GxStage script performs phenotype pairing, missing-sample handling,
-and QC only. It does not use genotype/PCA files and does not estimate a
-genotype-by-stage interaction or perform association testing. Its
-outputs should not be described as GWAS results.
 
 ## Execution validation
 
