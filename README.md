@@ -57,9 +57,6 @@ The scripts expect the project directory structure and input file names document
 
 The target-BIN extraction workflow uses FarmCPU association files from the MAF 0.05 GWAS dataset. The Master script additionally applies `MAF >= 0.05` and `P.value <= 1e-5` when extracting SNPs. Binary occurrence summaries use `P.value < 1e-5`; when an input association file contains a MAF column, the script also applies `MAF >= 0.05`. If the MAF column is absent in the binary-occurrence input, the file is assumed to have come from the upstream MAF 0.05 GWAS run.
 
-## Important interpretation note
-
-The GxStage script currently performs phenotype pairing, missing-sample handling, and QC only. It does not use genotype/PCA files and does not estimate a genotype-by-stage interaction or perform association testing. Do not describe its outputs as GWAS results.
 
 ## Execution validation
 
