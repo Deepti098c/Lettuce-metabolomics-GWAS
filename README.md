@@ -5,6 +5,7 @@ This repository contains three R workflows used in the lettuce metabolomics/GWAS
 1. **Binary occurrence analysis** summarizes significant FarmCPU associations by metabolite and 10-Mb genomic bin for each of six metabolomics datasets.
 2. **Master BIN extraction** combines the six binary-occurrence summaries with the corresponding FarmCPU results and extracts significant SNPs from six predefined target BINs.
 3. **GxStage paired phenotype audit** matches Young and Mature phenotype records by accession and produces paired phenotype/QC tables. It is an audit and data-preparation script only; it does not fit a GWAS model.
+4. **04_Coabundance_Network:** Python-based metabolic co-abundance network analysis that constructs stage-specific Pearson correlation networks for Young and Mature samples and generates comparative core-periphery visualizations.
 
 ## Repository structure
 
