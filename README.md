@@ -190,6 +190,22 @@ release.
 The packaged scripts should also be checked against the exact versions
 used to generate the original project results.
 
+## Authors and Contributors
+
+This repository contains computational workflows developed and contributed by researchers involved in the lettuce metabolomics project.
+
+**Repository maintainer**
+- Deepti Nigam – Repository organization, workflow integration, documentation, and maintenance.
+
+**Workflow contributions**
+- Deepti Nigam – R-based workflows for binary occurrence analysis, target genomic BIN extraction, and G×Stage paired phenotype auditing.
+- Ivan Simko – Contributions to the metabolite co-abundance network and QTL/mQTL hotspot permutation workflows.
+
+Please refer to the associated manuscript for the complete scientific author list and institutional affiliations.
+
+We acknowledge all contributors for their contributions to the development, analysis, and documentation of these workflows.
+
+
 ## Suggested citation and attribution
 
 If these workflows support a publication, cite the associated manuscript
